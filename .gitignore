@@ -1,0 +1,12 @@
+# Nix / direnv のローカル成果物
+result
+result-*
+.direnv/
+
+# OS が作る不要ファイル
+.DS_Store
+
+# claude: 配布可能な agents/ skills/ のみ許可、他(認証情報等)は防御的に無視
+claude/*
+!claude/agents/
+!claude/skills/
