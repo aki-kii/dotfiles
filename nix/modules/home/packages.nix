@@ -10,5 +10,7 @@
     neovim
     lazygit
     gitleaks
+    gh
+    ghq
   ];
 }
