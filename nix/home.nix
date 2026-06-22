@@ -5,6 +5,7 @@
     ./modules/home/git.nix
     ./modules/home/zsh.nix
     ./modules/home/claude.nix
+    ./modules/home/neovim.nix
   ];
 
   home.username = "ikedaakihisa";
